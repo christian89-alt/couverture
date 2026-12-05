@@ -34,6 +34,8 @@
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.css" />
+
 
   <!--RJPD -->
   <script id="Cookiebot" data-culture="EN" src="https://consent.cookiebot.com/uc.js"
@@ -80,8 +82,9 @@
             <div class="row justify-content-center" data-aos="fade-up" data-aos-delay="100">
               <div class="col-lg-6 text-center">
                 <h2>Christian Duboc Services </h2>
-                <p>Spécialiste du batiment je vous propose mes services pour réaliser tous vos projets d'amélioration, d'entretien de votre patrimoine immobilier.
-                  </p>
+                <p>Spécialiste du batiment je vous propose mes services pour réaliser tous vos projets d'amélioration,
+                  d'entretien de votre patrimoine immobilier.
+                </p>
                 <a href="contact.html" class="btn-get-started">Contact</a>
               </div>
             </div>
@@ -211,7 +214,10 @@
         <!-- Section Title -->
         <div class="container section-title" data-aos="fade-up">
           <h2>Mon offre de service</h2>
-          <p>Je vous propose mes services pour vous aider à l'entretien et l'amélioration de votre patrimoine immobilier. J'interviens notamment dans vos besoins de couverture, dans l'optimisation de votre consommation énergétique, l'embellissement de votre patrimoine immobilier. Enfin je prends en charge l'ensemble de la maintenance de votre parc immobilier.</p>
+          <p>Je vous propose mes services pour vous aider à l'entretien et l'amélioration de votre patrimoine
+            immobilier. J'interviens notamment dans vos besoins de couverture, dans l'optimisation de votre consommation
+            énergétique, l'embellissement de votre patrimoine immobilier. Enfin je prends en charge l'ensemble de la
+            maintenance de votre parc immobilier.</p>
         </div><!-- End Section Title -->
 
         <div class="container">
@@ -227,7 +233,8 @@
                   <div class="col-xl-7 d-flex align-items-center">
                     <div class="card-body">
                       <h4 class="card-title">Entretien toiture</h4>
-                      <p>Je vous propose d'assurer l'entretiens de vos toitures, de procéder à vos démoussages et vos recherche de fuites.</p>
+                      <p>Je vous propose d'assurer l'entretiens de vos toitures, de procéder à vos démoussages et vos
+                        recherche de fuites.</p>
                     </div>
                   </div>
                 </div>
@@ -244,7 +251,7 @@
                     <div class="card-body">
                       <h4 class="card-title">Isolation intérieur </h4>
                       <p>Je rénove votre intérieur, et rend plus fonctionnel, mieux isolé,... Je prend
-                        en charge l'ensemble de la création, ou de l'optimisation de votre intérieur. </p> 
+                        en charge l'ensemble de la création, ou de l'optimisation de votre intérieur. </p>
                     </div>
                   </div>
                 </div>
@@ -261,7 +268,8 @@
                   <div class="col-xl-7 d-flex align-items-center">
                     <div class="card-body">
                       <h4 class="card-title">Aménagement extérieur</h4>
-                      <p>Je vous propose d'être l'artisan de votre extérieur en créant pour vous votre piscine ou en effectuant la maintenance régulière.</p>
+                      <p>Je vous propose d'être l'artisan de votre extérieur en créant pour vous votre piscine ou en
+                        effectuant la maintenance régulière.</p>
                     </div>
                   </div>
                 </div>
@@ -277,7 +285,8 @@
                   <div class="col-xl-7 d-flex align-items-center">
                     <div class="card-body">
                       <h4 class="card-title">Conseil entreprise</h4>
-                      <p>Christian Duboc Service est aussi votre partenaire dans la gestion le développement, la réalisation de vos investissements immobiliers privés ou professionnels. </p>
+                      <p>Christian Duboc Service est aussi votre partenaire dans la gestion le développement, la
+                        réalisation de vos investissements immobiliers privés ou professionnels. </p>
 
                     </div>
                   </div>
@@ -285,7 +294,7 @@
               </div>
             </div><!-- End Card Item -->
 
-             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
               <div class="card-item">
                 <div class="row">
                   <div class="col-xl-5">
@@ -294,13 +303,15 @@
                   <div class="col-xl-7 d-flex align-items-center">
                     <div class="card-body">
                       <h4 class="card-title">Maintenance parc locatif </h4>
-                      <p>Vous êtes un bailleurs et vous louer votre appartement de façon temporaire ou en longue durée. Je vous propose de prendre en charge le nettoyage de celui-ci après chaque location.Pour que vos clients soient toujours satisafit et fidèles. </p>
+                      <p>Vous êtes un bailleurs et vous louer votre appartement de façon temporaire ou en longue durée.
+                        Je vous propose de prendre en charge le nettoyage de celui-ci après chaque location.Pour que vos
+                        clients soient toujours satisafit et fidèles. </p>
                     </div>
                   </div>
                 </div>
               </div>
             </div><!-- End Card Item -->
-             <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
               <div class="card-item">
                 <div class="row">
                   <div class="col-xl-5">
@@ -482,6 +493,16 @@
 
       <!-- Main JS File -->
       <script src="assets/js/main.js"></script>
+
+
+      <script src="https://vdk-viber-runtime-prod.bot.botpress.host/edge/webchat.js"></script>
+      <script>
+        fetch("https://vdk-viber-runtime-prod.bot.botpress.host/edge/bots/45c33805-8882-45b7-ba36-8216b23673a5/config")
+          .then((res) => res.json())
+          .then(({ webchat }) =>
+            VdkEdgeWebchat.mount({ ...webchat, mode: "bubble", baseUrl: "https://vdk-viber-runtime-prod.bot.botpress.host", botId: "45c33805-8882-45b7-ba36-8216b23673a5" })
+          )
+      </script>
 
   </body>
 
